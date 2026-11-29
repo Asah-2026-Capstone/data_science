@@ -18,21 +18,4 @@ Syam Florist merupakan UMKM florist yang melayani penjualan buket bunga, buket u
 
 ---
 
-## 2. Struktur Repositori
-
-```text
-├── .gitignore                        # Pengecualian data mentah (PII) & aset biner besar
-├── README.md                         # Dokumentasi utama proyek Data Science
-├── notebooks/
-│   └── SyamFlorist_DS.ipynb          # Notebook lengkap: Wrangling, EDA, Split, Model, & Audit
-├── data/
-│   ├── processed/                    # Dataset bersih, ringkasan KPI, & hasil evaluasi model
-│   └── ai_splits/                    # Pembagian data latih, validasi, & uji bebas kebocoran
-├── models/
-│   ├── syamflorist_intent_model.joblib       # Artefak model klasifikasi kebutuhan acara
-│   ├── syamflorist_recommender.joblib        # Artefak mesin rekomendasi produk katalog
-│   ├── model_integration_contract.json       # Contoh payload & response endpoint /predict-need
-│   └── confusion_matrix_nb_vs_lr.png         # Visualisasi perbandingan Confusion Matrix
-└── dashboard/
-    ├── app_dashboard.py              # Aplikasi dasbor monitoring bisnis (Streamlit)
-    └── requirements.txt              # Daftar pustaka Python untuk menjalankan dasbor
+## 2. Dasbor Web
