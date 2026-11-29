@@ -1,0 +1,8 @@
+model,param,val_macro_f1_pct
+Multinomial Naive Bayes,alpha=0.1,100.0
+Multinomial Naive Bayes,alpha=0.5,99.21
+Multinomial Naive Bayes,alpha=1.0,94.97
+Logistic Regression,C=0.5,69.03
+Logistic Regression,C=1.0,69.36
+Logistic Regression,C=2.0,71.95
+Logistic Regression,C=5.0,71.95

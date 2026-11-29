@@ -1,0 +1,9 @@
+label,train_rows,val_rows,test_rows,total_rows,train_pct
+Dukacita,32,52,16,100,32.0
+Penyemangat,72,9,18,99,72.7
+Peresmian,67,22,10,99,67.7
+Pernikahan,71,11,14,96,74.0
+Romantis,78,12,9,99,78.8
+Sidang,62,9,27,98,63.3
+Ulang Tahun,76,5,17,98,77.6
+Wisuda,85,5,9,99,85.9

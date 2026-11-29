@@ -1,0 +1,4 @@
+model,test_accuracy_pct,test_macro_f1_pct,manual_eval_acc_pct,manual_eval_f1_pct,ooc_rejection_rate_pct
+Multinomial Naive Bayes,100.0,100.0,95.0,94.6,20.0
+Logistic Regression (Balanced),100.0,100.0,92.5,92.1,86.67
+LinearSVC (Calibrated),100.0,100.0,92.5,92.1,53.33

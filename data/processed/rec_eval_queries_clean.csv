@@ -1,0 +1,21 @@
+query_id,query_text,occasion,budget_max,color_pref,relevant_product_ids,label_status,reviewer_note
+Q01,"kak buket wisuda buat temen budget 100rb, suka warna pink",Wisuda,100000,Pink,BKT-WIS-001|CST-MNY-001|BNG-MWR-PNK,validated,ditinjau Revata
+Q02,"bunga sidang skripsi yg simpel, maks 75 ribu",Sidang,75000,,BKT-SDG-001|CST-SNK-001|BNG-MTH-YLW,validated,ditinjau Revata
+Q03,"buket ultah buat pacar, warna merah, 150rb",Ulang Tahun,150000,Merah,BKT-ULT-001|BNG-MWR-RED|CST-MNY-001,validated,ditinjau Revata
+Q04,"mau kasih bunga anniversary ke istri, budget 300rb",Romantis,300000,,BKT-ANV-001|BNG-MWR-RED|BNG-LLY-PRP,validated,ditinjau Revata
+Q05,"papan bunga dukacita utk kantor, budget 700rb",Dukacita,700000,,PAP-DUK-001|STD-DUK-001,validated,ditinjau Revata
+Q06,ucapan duka cita tp budget cuma 100rb,Dukacita,100000,,BNG-MWR-WHT|BNG-AST-WHT|BNG-PIK-WHT,validated,ditinjau Revata
+Q07,"standing flower grand opening cafe, 1 juta",Peresmian,1000000,,STD-UCP-001|PAP-UCP-001|BMJ-UCP-001,validated,ditinjau Revata
+Q08,"bunga meja buat resepsi nikahan, putih, 400rb",Pernikahan,400000,Putih,BMJ-UCP-001,validated,ditinjau Revata
+Q09,"temen lg sedih abis putus, mau kasih bunga 50rb",Penyemangat,50000,,BKT-ULT-001|CST-SNK-001|BNG-AST-BLU,validated,ditinjau Revata
+Q10,"bunga penyemangat warna kuning, budget 30rb",Penyemangat,30000,Kuning,BNG-AST-YLW|BNG-CLM-YLW,validated,ditinjau Revata
+Q11,"hadiah wisuda adik, bunga matahari, 50rb",Wisuda,50000,Kuning,BNG-MTH-YLW|BKT-WIS-001,validated,ditinjau Revata
+Q12,"mawar setangkai buat ultah ibu, 25rb",Ulang Tahun,25000,,BNG-MWR-RED|BNG-MWR-PNK|BNG-MWR-MGT,validated,ditinjau Revata
+Q13,"buket lamaran romantis putih, 200rb",Romantis,200000,Putih,BKT-ANV-001|BNG-MWR-WHT,validated,ditinjau Revata
+Q14,"karangan bunga peresmian kantor cabang, 600rb",Peresmian,600000,,PAP-UCP-001|STD-UCP-001|BMJ-UCP-001,validated,ditinjau Revata
+Q15,"bunga sidang tesis warna ungu, 60rb",Sidang,60000,Ungu,BKT-SDG-001|BNG-PIK-PRP|BNG-CLM-PRP,validated,ditinjau Revata
+Q16,"kado ulang tahun sahabat, budget 20rb aja",Ulang Tahun,20000,,BNG-MWR-PNK|BNG-MWR-RED|BNG-AST-YLW,validated,ditinjau Revata
+Q17,buket uang buat wisuda kakak,Wisuda,150000,,CST-MNY-001,validated,ditinjau Revata
+Q18,"bunga buat temen yg lg galau, biru, 20rb",Penyemangat,20000,Biru,BNG-AST-BLU,validated,ditinjau Revata
+Q19,"bunga pernikahan sahabat, budget 50rb",Pernikahan,50000,,BKT-ANV-001|CST-MNY-001|BNG-MWR-WHT,validated,ditinjau Revata
+Q20,papan bunga nikahan 500rb,Pernikahan,500000,,STD-UCP-001|BMJ-UCP-001,validated,ditinjau Revata

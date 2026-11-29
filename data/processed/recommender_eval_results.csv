@@ -1,0 +1,21 @@
+query_id,query_text,target_occasion,predicted_event,budget_max,recommended_skus,target_skus,within_budget,fallback_used,hit_at_3
+Q01,"kak buket wisuda buat temen budget 100rb, suka warna pink",Wisuda,Wisuda,100000,"BKT-WIS-001, BNG-MWR-PNK, CST-MNY-001","BKT-WIS-001, CST-MNY-001, BNG-MWR-PNK",True,False,True
+Q02,"bunga sidang skripsi yg simpel, maks 75 ribu",Sidang,Sidang,75000,"BKT-SDG-001, BNG-MWR-PNK, BNG-AST-YLW","BKT-SDG-001, CST-SNK-001, BNG-MTH-YLW",True,False,True
+Q03,"buket ultah buat pacar, warna merah, 150rb",Ulang Tahun,Ulang Tahun,150000,"BKT-ULT-001, BNG-MWR-RED, CST-MNY-001","BKT-ULT-001, BNG-MWR-RED, CST-MNY-001",True,False,True
+Q04,"mau kasih bunga anniversary ke istri, budget 300rb",Romantis,Romantis,300000,"BKT-ANV-001, BNG-MWR-WHT, BNG-MWR-RED","BKT-ANV-001, BNG-MWR-RED, BNG-LLY-PRP",True,False,True
+Q05,"papan bunga dukacita utk kantor, budget 700rb",Dukacita,Dukacita,700000,"PAP-DUK-001, BNG-AST-WHT, BNG-MWR-WHT","PAP-DUK-001, STD-DUK-001",True,False,True
+Q06,ucapan duka cita tp budget cuma 100rb,Dukacita,Dukacita,100000,"BNG-AST-WHT, BNG-MWR-WHT, BNG-PIK-WHT","BNG-MWR-WHT, BNG-AST-WHT, BNG-PIK-WHT",True,False,True
+Q07,"standing flower grand opening cafe, 1 juta",Peresmian,Peresmian,1000000,"STD-UCP-001, PAP-UCP-001, BNG-MWR-MGT","STD-UCP-001, PAP-UCP-001, BMJ-UCP-001",True,False,True
+Q08,"bunga meja buat resepsi nikahan, putih, 400rb",Pernikahan,Pernikahan,400000,"BMJ-UCP-001, BNG-AST-WHT, BNG-MWR-WHT",BMJ-UCP-001,True,False,True
+Q09,"temen lg sedih abis putus, mau kasih bunga 50rb",Penyemangat,Penyemangat,50000,"BKT-ULT-001, BNG-AST-YLW, BNG-AST-BLU","BKT-ULT-001, CST-SNK-001, BNG-AST-BLU",True,False,True
+Q10,"bunga penyemangat warna kuning, budget 30rb",Penyemangat,Penyemangat,30000,"BNG-AST-YLW, BNG-AST-BLU, BNG-CLM-PRP","BNG-AST-YLW, BNG-CLM-YLW",True,False,True
+Q11,"hadiah wisuda adik, bunga matahari, 50rb",Wisuda,Wisuda,50000,"BNG-MTH-YLW, BKT-WIS-001, BNG-AST-WHT","BNG-MTH-YLW, BKT-WIS-001",True,False,True
+Q12,"mawar setangkai buat ultah ibu, 25rb",Ulang Tahun,Ulang Tahun,25000,"BNG-MWR-RED, BNG-MWR-PNK, BNG-MWR-MGT","BNG-MWR-RED, BNG-MWR-PNK, BNG-MWR-MGT",True,False,True
+Q13,"buket lamaran romantis putih, 200rb",Romantis,Romantis,200000,"BKT-ANV-001, BNG-MWR-WHT, BNG-LLY-WHT","BKT-ANV-001, BNG-MWR-WHT",True,False,True
+Q14,"karangan bunga peresmian kantor cabang, 600rb",Peresmian,Peresmian,600000,"PAP-UCP-001, STD-UCP-001, BNG-MWR-MGT","PAP-UCP-001, STD-UCP-001, BMJ-UCP-001",True,False,True
+Q15,"bunga sidang tesis warna ungu, 60rb",Sidang,Sidang,60000,"BKT-SDG-001, BNG-CLM-PRP, BNG-PIK-PRP","BKT-SDG-001, BNG-PIK-PRP, BNG-CLM-PRP",True,False,True
+Q16,"kado ulang tahun sahabat, budget 20rb aja",Ulang Tahun,Ulang Tahun,20000,"BNG-MWR-RED, BNG-MWR-PNK, BNG-AST-YLW","BNG-MWR-PNK, BNG-MWR-RED, BNG-AST-YLW",True,False,True
+Q17,buket uang buat wisuda kakak,Wisuda,Wisuda,150000,"CST-MNY-001, BKT-WIS-001, CST-SNK-001",CST-MNY-001,True,False,True
+Q18,"bunga buat temen yg lg galau, biru, 20rb",Penyemangat,Penyemangat,20000,"BNG-AST-BLU, BNG-AST-YLW, BNG-CLM-PRP",BNG-AST-BLU,True,False,True
+Q19,"bunga pernikahan sahabat, budget 50rb",Pernikahan,Pernikahan,50000,"BNG-AST-WHT, BNG-MWR-WHT, BNG-MWR-RED","BKT-ANV-001, CST-MNY-001, BNG-MWR-WHT",True,False,True
+Q20,papan bunga nikahan 500rb,Pernikahan,Pernikahan,500000,"BNG-AST-WHT, BNG-MWR-WHT, BNG-MWR-RED","STD-UCP-001, BMJ-UCP-001",True,False,False

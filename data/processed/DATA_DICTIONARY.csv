@@ -1,0 +1,122 @@
+table_name,column_name,dtype,non_null_count,unique_count,sample_value,description
+products_catalog_clean.csv,product_id,object,31,31,BKT-WIS-001,Kode unik SKU katalog produk Syam Florist
+products_catalog_clean.csv,product_name,object,31,31,Buket Bunga Wisuda,Nama produk pada katalog
+products_catalog_clean.csv,category,object,31,7,Buket,Kategori rangkaian atau bunga
+products_catalog_clean.csv,item_type,object,31,3,product,"Jenis item: product (produk utama), component (daun hias), addon (pembungkus)"
+products_catalog_clean.csv,product_group,object,31,16,Buket,Kelompok jenis bunga atau produk untuk pemetaan transaksi kasir
+products_catalog_clean.csv,price,int64,31,10,50000,Harga dasar produk dalam Rupiah (IDR)
+products_catalog_clean.csv,price_type,object,31,2,Start From,Kolom price_type pada products_catalog_clean.csv
+products_catalog_clean.csv,unit,object,31,6,Buket,Kolom unit pada products_catalog_clean.csv
+products_catalog_clean.csv,dominant_color,object,31,23,"Pink, Putih, Custom",Kolom dominant_color pada products_catalog_clean.csv
+products_catalog_clean.csv,base_flowers,object,31,28,"Custom / Florist's Choice (Mawar, Matahari, dll sesuai budge",Kolom base_flowers pada products_catalog_clean.csv
+products_catalog_clean.csv,filler_flowers,object,31,12,"Custom / Florist's Choice (Pikok, Aster, Daun Ruskus/Sridago",Kolom filler_flowers pada products_catalog_clean.csv
+products_catalog_clean.csv,wrapping_paper,object,31,9,Cellophane (Opsional Tambah Kertas Kraft +Rp10.000/lembar),Kolom wrapping_paper pada products_catalog_clean.csv
+products_catalog_clean.csv,event_tags,object,31,25,Wisuda,Tag momen/acara yang sesuai dengan label kebutuhan pelanggan
+products_catalog_clean.csv,stock_status,object,31,2,Ready,Kolom stock_status pada products_catalog_clean.csv
+products_catalog_clean.csv,image_file_name,object,31,31,BKT-WIS-001.jpg,Kolom image_file_name pada products_catalog_clean.csv
+products_catalog_clean.csv,description,object,31,31,Buket bunga segar spesial momen wisuda. Harga mulai dari Rp ,Kolom description pada products_catalog_clean.csv
+products_catalog_clean.csv,data_source,object,31,1,primary_umkm_standardized,Kolom data_source pada products_catalog_clean.csv
+products_catalog_clean.csv,is_synthetic,bool,31,1,False,Penanda data sintetis (True/False)
+products_catalog_clean.csv,data_label,object,31,1,data asli,Keterangan sumber data: 'data asli' atau 'data contoh'
+catalog_recommendation_ready.csv,product_id,object,27,27,BKT-WIS-001,Kode unik SKU katalog produk Syam Florist
+catalog_recommendation_ready.csv,product_name,object,27,27,Buket Bunga Wisuda,Nama produk pada katalog
+catalog_recommendation_ready.csv,category,object,27,6,Buket,Kategori rangkaian atau bunga
+catalog_recommendation_ready.csv,item_type,object,27,1,product,"Jenis item: product (produk utama), component (daun hias), addon (pembungkus)"
+catalog_recommendation_ready.csv,product_group,object,27,12,Buket,Kelompok jenis bunga atau produk untuk pemetaan transaksi kasir
+catalog_recommendation_ready.csv,price,int64,27,9,50000,Harga dasar produk dalam Rupiah (IDR)
+catalog_recommendation_ready.csv,price_type,object,27,2,Start From,Kolom price_type pada catalog_recommendation_ready.csv
+catalog_recommendation_ready.csv,unit,object,27,5,Buket,Kolom unit pada catalog_recommendation_ready.csv
+catalog_recommendation_ready.csv,dominant_color,object,27,20,"Pink, Putih, Custom",Kolom dominant_color pada catalog_recommendation_ready.csv
+catalog_recommendation_ready.csv,base_flowers,object,27,27,"Custom / Florist's Choice (Mawar, Matahari, dll sesuai budge",Kolom base_flowers pada catalog_recommendation_ready.csv
+catalog_recommendation_ready.csv,filler_flowers,object,27,10,"Custom / Florist's Choice (Pikok, Aster, Daun Ruskus/Sridago",Kolom filler_flowers pada catalog_recommendation_ready.csv
+catalog_recommendation_ready.csv,wrapping_paper,object,27,6,Cellophane (Opsional Tambah Kertas Kraft +Rp10.000/lembar),Kolom wrapping_paper pada catalog_recommendation_ready.csv
+catalog_recommendation_ready.csv,event_tags,object,27,24,Wisuda,Tag momen/acara yang sesuai dengan label kebutuhan pelanggan
+catalog_recommendation_ready.csv,stock_status,object,27,2,Ready,Kolom stock_status pada catalog_recommendation_ready.csv
+catalog_recommendation_ready.csv,image_file_name,object,27,27,BKT-WIS-001.jpg,Kolom image_file_name pada catalog_recommendation_ready.csv
+catalog_recommendation_ready.csv,description,object,27,27,Buket bunga segar spesial momen wisuda. Harga mulai dari Rp ,Kolom description pada catalog_recommendation_ready.csv
+catalog_recommendation_ready.csv,data_source,object,27,1,primary_umkm_standardized,Kolom data_source pada catalog_recommendation_ready.csv
+catalog_recommendation_ready.csv,is_synthetic,bool,27,1,False,Penanda data sintetis (True/False)
+catalog_recommendation_ready.csv,data_label,object,27,1,data asli,Keterangan sumber data: 'data asli' atau 'data contoh'
+sales_transactions_clean.csv,transaction_id,object,442,442,TRX-20260801-S002,Nomor unik transaksi penjualan
+sales_transactions_clean.csv,transaction_date,object,442,442,2026-08-01 10:10:49,Kolom transaction_date pada sales_transactions_clean.csv
+sales_transactions_clean.csv,raw_item_name,object,442,31,Mawar Magenta,Kolom raw_item_name pada sales_transactions_clean.csv
+sales_transactions_clean.csv,item_name,object,442,82,Mawar Magenta,Kolom item_name pada sales_transactions_clean.csv
+sales_transactions_clean.csv,category,object,442,7,Bunga Potong,Kategori rangkaian atau bunga
+sales_transactions_clean.csv,total_price,int64,442,38,40000,Nilai transaksi bersih dalam Rupiah (IDR)
+sales_transactions_clean.csv,payment_method,object,442,3,QRIS,"Metode pembayaran: QRIS, Transfer Bank, atau Tunai"
+sales_transactions_clean.csv,event_category,object,442,9,Umum,Kategori acara pembelian yang sudah diseragamkan
+sales_transactions_clean.csv,payment_status,object,442,2,Lunas,"Status pembayaran: Lunas, DP, atau Dibatalkan"
+sales_transactions_clean.csv,is_synthetic,bool,442,2,True,Penanda data sintetis (True/False)
+sales_transactions_clean.csv,data_source,object,442,2,synthetic_augmented,Kolom data_source pada sales_transactions_clean.csv
+sales_transactions_clean.csv,data_label,object,442,2,data contoh,Keterangan sumber data: 'data asli' atau 'data contoh'
+sales_transactions_clean.csv,item_name_clean,object,442,74,Mawar Magenta,Kolom item_name_clean pada sales_transactions_clean.csv
+sales_transactions_clean.csv,mapped_target,object,442,29,BNG-MWR-MGT,Kode produk atau kelompok produk hasil pemetaan item kasir
+sales_transactions_clean.csv,match_level,object,442,4,sku,Kolom match_level pada sales_transactions_clean.csv
+sales_transactions_clean.csv,item_type,object,442,3,product,"Jenis item: product (produk utama), component (daun hias), addon (pembungkus)"
+sales_transactions_clean.csv,product_group,object,442,16,Mawar,Kelompok jenis bunga atau produk untuk pemetaan transaksi kasir
+sales_transactions_clean.csv,is_price_outlier_fixed,bool,442,2,False,Kolom is_price_outlier_fixed pada sales_transactions_clean.csv
+sales_transactions_clean.csv,is_price_imputed,bool,442,2,False,Kolom is_price_imputed pada sales_transactions_clean.csv
+sales_transactions_clean.csv,transaction_datetime,datetime64[ns],442,442,2026-08-01 10:10:49,Waktu transaksi standar (YYYY-MM-DD HH:MM:SS)
+sales_transactions_clean.csv,date,object,442,93,2026-08-01,Kolom date pada sales_transactions_clean.csv
+sales_transactions_clean.csv,month,object,442,4,2026-08,Kolom month pada sales_transactions_clean.csv
+sales_transactions_clean.csv,day_of_week,object,442,7,Saturday,Kolom day_of_week pada sales_transactions_clean.csv
+sales_transactions_clean.csv,is_weekend,bool,442,2,True,Kolom is_weekend pada sales_transactions_clean.csv
+sales_transactions_clean.csv,hour,int32,442,11,10,Kolom hour pada sales_transactions_clean.csv
+customer_reviews_clean.csv,review_id,object,51,51,Ci9DQUlRQUNvZENodHljRjlvT2xBeVJtY3RPVmRsUWxkeWVsVnpNamxDYzJ4,Kolom review_id pada customer_reviews_clean.csv
+customer_reviews_clean.csv,reviewer_alias,object,51,51,REV-001,ID anonim pengulas Google Maps (pengganti identitas pribadi)
+customer_reviews_clean.csv,review_rating,int64,51,2,1,Rating ulasan bintang 1 sampai 5
+customer_reviews_clean.csv,author_reviews_count,int64,51,13,6,Kolom author_reviews_count pada customer_reviews_clean.csv
+customer_reviews_clean.csv,is_synthetic,bool,51,1,False,Penanda data sintetis (True/False)
+customer_reviews_clean.csv,data_source,object,51,1,google_maps_outscraper,Kolom data_source pada customer_reviews_clean.csv
+customer_reviews_clean.csv,data_label,object,51,1,data asli,Keterangan sumber data: 'data asli' atau 'data contoh'
+customer_reviews_clean.csv,review_datetime,datetime64[ns],51,50,2026-02-14 02:51:46,Kolom review_datetime pada customer_reviews_clean.csv
+customer_reviews_clean.csv,review_month,object,51,13,2026-02,Kolom review_month pada customer_reviews_clean.csv
+customer_reviews_clean.csv,has_review_text,bool,51,2,True,Kolom has_review_text pada customer_reviews_clean.csv
+customer_reviews_clean.csv,has_owner_answer,bool,51,2,True,Kolom has_owner_answer pada customer_reviews_clean.csv
+customer_reviews_clean.csv,review_text_clean,object,51,38,mengecewakan hasil bunganya tidak sesuai dengan janji kepada,Kolom review_text_clean pada customer_reviews_clean.csv
+customer_reviews_clean.csv,owner_answer_clean,object,51,34,"maaf kak,, untuk kesalahan Peking nya di karna kan,, itu ter",Kolom owner_answer_clean pada customer_reviews_clean.csv
+customer_reviews_clean.csv,sentiment_label,object,51,2,Negatif,Kelompok sentimen ulasan (Positif/Netral/Negatif)
+customer_reviews_clean.csv,review_topic,object,51,6,Keluhan Pengemasan & Kesesuaian,Topik utama yang dibahas pada ulasan
+dataset_teks_clean.csv,text_id,object,788,788,TXT-001,ID unik kalimat pelanggan
+dataset_teks_clean.csv,raw_text,object,788,788,Butuh bunga papan atau standing cepat utk kabar duka meningg,Teks asli pesan pelanggan sebelum pembersihan
+dataset_teks_clean.csv,label,object,788,8,Dukacita,Label kebutuhan/acara pelanggan (8 kategori)
+dataset_teks_clean.csv,template_group,object,788,98,DUKACI-C05,Kode kelompok pola kalimat untuk pembagian train/val tanpa leakage
+dataset_teks_clean.csv,channel,object,788,3,WhatsApp,Kolom channel pada dataset_teks_clean.csv
+dataset_teks_clean.csv,is_synthetic,bool,788,1,True,Penanda data sintetis (True/False)
+dataset_teks_clean.csv,data_source,object,788,1,simulated_customer_chat,Kolom data_source pada dataset_teks_clean.csv
+dataset_teks_clean.csv,data_label,object,788,1,data contoh,Keterangan sumber data: 'data asli' atau 'data contoh'
+dataset_teks_clean.csv,clean_text,object,788,788,butuh bunga papan atau standing cepat untuk kabar duka menin,Teks bersih huruf kecil dan sudah dinormalisasi dari kata singkatan
+dataset_teks_clean.csv,word_count,int64,788,11,19,Kolom word_count pada dataset_teks_clean.csv
+image_metadata_clean.csv,image_path,object,55,55,foto_buket_katalog/ACC-CLP-001.jpg,Kolom image_path pada image_metadata_clean.csv
+image_metadata_clean.csv,source_folder,object,55,2,foto_buket_katalog,Kolom source_folder pada image_metadata_clean.csv
+image_metadata_clean.csv,file_name,object,55,55,ACC-CLP-001.jpg,Kolom file_name pada image_metadata_clean.csv
+image_metadata_clean.csv,product_id,object,50,31,ACC-CLP-001,Kode unik SKU katalog produk Syam Florist
+image_metadata_clean.csv,name_issue,bool,55,1,False,Kolom name_issue pada image_metadata_clean.csv
+image_metadata_clean.csv,file_size_kb,float64,55,55,72.6,Kolom file_size_kb pada image_metadata_clean.csv
+image_metadata_clean.csv,width,int64,55,42,851,Kolom width pada image_metadata_clean.csv
+image_metadata_clean.csv,height,int64,55,41,613,Kolom height pada image_metadata_clean.csv
+image_metadata_clean.csv,color_mode,object,55,2,RGB,Kolom color_mode pada image_metadata_clean.csv
+image_metadata_clean.csv,is_corrupt,bool,55,1,False,Kolom is_corrupt pada image_metadata_clean.csv
+image_metadata_clean.csv,has_near_duplicate,bool,55,1,False,Kolom has_near_duplicate pada image_metadata_clean.csv
+image_metadata_clean.csv,sha1,object,55,55,f521bd43f1bce878cd2a951006e0433ffd708a2d,Kolom sha1 pada image_metadata_clean.csv
+image_metadata_clean.csv,ahash,object,55,55,7070707272727202,Kolom ahash pada image_metadata_clean.csv
+image_metadata_clean.csv,is_synthetic,bool,55,1,False,Penanda data sintetis (True/False)
+image_metadata_clean.csv,data_source,object,55,5,foto_tim,Kolom data_source pada image_metadata_clean.csv
+image_metadata_clean.csv,aspect_ratio,float64,55,33,1.388,Kolom aspect_ratio pada image_metadata_clean.csv
+rec_eval_queries_clean.csv,query_id,object,20,20,Q01,Kolom query_id pada rec_eval_queries_clean.csv
+rec_eval_queries_clean.csv,query_text,object,20,20,"kak buket wisuda buat temen budget 100rb, suka warna pink",Kolom query_text pada rec_eval_queries_clean.csv
+rec_eval_queries_clean.csv,occasion,object,20,8,Wisuda,Kolom occasion pada rec_eval_queries_clean.csv
+rec_eval_queries_clean.csv,budget_max,int64,20,15,100000,Kolom budget_max pada rec_eval_queries_clean.csv
+rec_eval_queries_clean.csv,color_pref,object,20,7,Pink,Kolom color_pref pada rec_eval_queries_clean.csv
+rec_eval_queries_clean.csv,relevant_product_ids,object,20,20,BKT-WIS-001|CST-MNY-001|BNG-MWR-PNK,Kolom relevant_product_ids pada rec_eval_queries_clean.csv
+rec_eval_queries_clean.csv,label_status,object,20,1,validated,Kolom label_status pada rec_eval_queries_clean.csv
+rec_eval_queries_clean.csv,reviewer_note,object,20,1,ditinjau Revata,Kolom reviewer_note pada rec_eval_queries_clean.csv
+intent_eval_manual_clean.csv,eval_id,object,40,40,MAN-001,Kolom eval_id pada intent_eval_manual_clean.csv
+intent_eval_manual_clean.csv,text,object,40,40,"permisi, bisa pesen bunga buat yang baru dapet gelar sarjana",Kolom text pada intent_eval_manual_clean.csv
+intent_eval_manual_clean.csv,label,object,40,8,Wisuda,Label kebutuhan/acara pelanggan (8 kategori)
+intent_eval_manual_clean.csv,source,object,40,1,tim_manual_seed,Kolom source pada intent_eval_manual_clean.csv
+intent_eval_manual_clean.csv,is_synthetic,bool,40,1,True,Penanda data sintetis (True/False)
+intent_eval_manual_clean.csv,clean_text,object,40,40,permisi bisa pesen bunga buat yang baru dapet gelar sarjana,Teks bersih huruf kecil dan sudah dinormalisasi dari kata singkatan
+out_of_context_questions_clean.csv,question_id,object,15,15,OOC-01,Kolom question_id pada out_of_context_questions_clean.csv
+out_of_context_questions_clean.csv,question,object,15,15,siapa presiden indonesia sekarang?,Kolom question pada out_of_context_questions_clean.csv
+out_of_context_questions_clean.csv,expected_behavior,object,15,1,tolak_sopan_arahkan_ke_layanan_toko,Kolom expected_behavior pada out_of_context_questions_clean.csv

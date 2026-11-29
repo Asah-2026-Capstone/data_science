@@ -1,0 +1,26 @@
+{
+  "build_date": "2026-11-23T23:59:59",
+  "catalog_total_sku": 31,
+  "catalog_recommendable_products": 27,
+  "primary_valid_sales_count": 100,
+  "primary_total_revenue_idr": 8170000,
+  "primary_avg_order_value_idr": 81700,
+  "all_valid_sales_count": 442,
+  "all_total_revenue_idr": 55065000,
+  "top_primary_event": "Umum",
+  "top_primary_product_group": "Buket",
+  "payment_method_breakdown_pct": {
+    "QRIS": 56.3,
+    "Tunai": 41.9,
+    "Tidak Tercatat": 1.8
+  },
+  "google_maps_review_count": 51,
+  "google_maps_avg_rating": 4.76,
+  "google_maps_positive_pct": 94.1,
+  "reporting_rules": {
+    "excluded_status": [
+      "Dibatalkan"
+    ],
+    "empty_period_default_idr": 0
+  }
+}

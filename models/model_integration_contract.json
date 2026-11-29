@@ -1,0 +1,55 @@
+{
+  "capstone_team": "A26-CS113",
+  "partner_umkm": "Syam Florist",
+  "selected_intent_model": "Multinomial Naive Bayes",
+  "ooc_confidence_threshold": 0.35,
+  "artifacts": {
+    "intent_model": "models/syamflorist_intent_model.joblib",
+    "recommender_model": "models/syamflorist_recommender.joblib",
+    "confusion_matrix_image": "models/confusion_matrix_nb_vs_lr.png"
+  },
+  "api_contract_example": {
+    "request_payload": {
+      "message": "kak mau cari buket buat temen wisuda budget 100rb",
+      "max_budget": 100000
+    },
+    "sample_response": {
+      "status": "ok",
+      "predicted_event": "Wisuda",
+      "confidence": 1.0,
+      "fallback_used": false,
+      "message": "Rekomendasi terbaik untuk momen Wisuda.",
+      "recommendations": [
+        {
+          "product_id": "BKT-WIS-001",
+          "product_name": "Buket Bunga Wisuda",
+          "category": "Buket",
+          "price": 50000,
+          "event_tags": "Wisuda",
+          "final_score": 0.848
+        },
+        {
+          "product_id": "CST-MNY-001",
+          "product_name": "Custom Buket Uang (Jasa Rangkai)",
+          "category": "Custom",
+          "price": 50000,
+          "event_tags": "Wisuda, Ulang Tahun, Romantis, Pernikahan",
+          "final_score": 0.716
+        },
+        {
+          "product_id": "CST-SNK-001",
+          "product_name": "Custom Buket Makanan / Snack (Jasa Rangkai)",
+          "category": "Custom",
+          "price": 50000,
+          "event_tags": "Wisuda, Sidang, Ulang Tahun, Penyemangat",
+          "final_score": 0.713
+        }
+      ]
+    }
+  },
+  "fastapi_endpoint": "/predict-need",
+  "hyperparameter_tuning": {
+    "best_naive_bayes_alpha": 0.1,
+    "best_logistic_regression_C": 2.0
+  }
+}

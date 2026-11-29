@@ -1,0 +1,41 @@
+eval_id,text,label,source,is_synthetic,clean_text
+MAN-001,"permisi, bisa pesen bunga buat yang baru dapet gelar sarjana?",Wisuda,tim_manual_seed,True,permisi bisa pesen bunga buat yang baru dapet gelar sarjana
+MAN-002,"bsk adek gue toga-an, ada buket yg ga norak?",Wisuda,tim_manual_seed,True,besok adek gue toga-an ada buket yang ga norak
+MAN-003,"kak mau order buket wisuda UI minggu ini, budget 150rb dapet apa ya",Wisuda,tim_manual_seed,True,kak mau order buket wisuda ui minggu ini budget 150rb dapet apa ya
+MAN-004,bunga tangan buat acara kelulusan kampus daerah depok bisa sameday?,Wisuda,tim_manual_seed,True,bunga tangan buat acara kelulusan kampus daerah depok bisa sameday
+MAN-005,carikan buket mawar + boneka toga dong min buat temen graduation,Wisuda,tim_manual_seed,True,carikan buket mawar boneka toga dong admin buat teman graduation
+MAN-006,"temenku baru beres sidang tadi siang, bisa kirim sore ini?",Sidang,tim_manual_seed,True,temenku baru beres sidang tadi siang bisa kirim sore ini
+MAN-007,ada bunga kecil aja buat yg abis ujian skripsi!!!,Sidang,tim_manual_seed,True,ada bunga kecil aja buat yang habis ujian skripsi
+MAN-008,kak pesen buket mini dong buat temen yg kelar sempro jam 2 nanti,Sidang,tim_manual_seed,True,kak pesen buket mini dong buat teman yang kelar sempro jam 2 nanti
+MAN-009,buat ngucapin selamat sidang pendadaran enaknya buket warna apa ya!!!,Sidang,tim_manual_seed,True,buat mengucapkan selamat sidang pendadaran enaknya buket warna apa ya
+MAN-010,mau kasih bunga ke pacar abis sidang kompre di gundar margonda,Sidang,tim_manual_seed,True,mau kasih bunga ke pacar habis sidang kompre di gundar margonda
+MAN-011,"mama ultah besok, pengen kasih bunga yg cantik",Ulang Tahun,tim_manual_seed,True,mama ulang tahun besok pengen kasih bunga yang cantik
+MAN-012,"bestie aku birthday, buket yg lucu ada?",Ulang Tahun,tim_manual_seed,True,bestie aku birthday buket yang lucu ada
+MAN-013,kak ada buket bunga + kartu ucapan happy birthday ga buat istri?,Ulang Tahun,tim_manual_seed,True,kak ada buket bunga kartu ucapan happy birthday ga buat istri
+MAN-014,mau pesen bunga buat kado ulang tahun adik perempuan ke-17,Ulang Tahun,tim_manual_seed,True,mau pesen bunga buat kado ulang tahun adik perempuan ke-17
+MAN-015,rekomendasi rangkaian bunga meja buat kejutan ultah bos kantor dong,Ulang Tahun,tim_manual_seed,True,rekomendasi rangkaian bunga meja buat kejutan ulang tahun bos kantor dong
+MAN-016,"mau surprise pasangan, 5 tahun nikah",Romantis,tim_manual_seed,True,mau surprise pasangan 5 tahun nikah
+MAN-017,buat nembak cewe enaknya bunga apa ya kak,Romantis,tim_manual_seed,True,buat nembak cewe enaknya bunga apa ya kak
+MAN-018,kak mau pesen mawar merah 20 tangkai buat anniversary jadian ke-2,Romantis,tim_manual_seed,True,kak mau pesen mawar merah 20 tangkai buat anniversary jadian ke-2
+MAN-019,ada paket buket romantis buat valentine besok malam ga min?,Romantis,tim_manual_seed,True,ada paket buket romantis buat valentine besok malam ga admin
+MAN-020,pengen kasih kejutan bunga ke tunangan pas dinner nanti malem,Romantis,tim_manual_seed,True,pengen kasih kejutan bunga ke tunangan pas dinner nanti malam
+MAN-021,"teman kantor akad sabtu, kirim rangkaian bisa?",Pernikahan,tim_manual_seed,True,teman kantor akad sabtu kirim rangkaian bisa
+MAN-022,BUTUH BUNGA BUAT KONDANGAN MINGGU DEPAN,Pernikahan,tim_manual_seed,True,butuh bunga buat kondangan minggu depan
+MAN-023,mau pesan papan bunga ucapan happy wedding ke gedung sasana kriya,Pernikahan,tim_manual_seed,True,mau pesan papan bunga ucapan happy wedding ke gedung sasana kriya
+MAN-024,kak bisa bikinin hand bouquet pengantin buat acara pemberkatan?,Pernikahan,tim_manual_seed,True,kak bisa bikinin hand bouquet pengantin buat acara pemberkatan
+MAN-025,order bunga papan nikahan atas nama divisi IT dikirim sabtu pagi ya,Pernikahan,tim_manual_seed,True,order bunga papan nikahan atas nama divisi it dikirim sabtu pagi ya
+MAN-026,"toko roti kami buka hari senin, mau pesan papan",Peresmian,tim_manual_seed,True,toko roti kami buka hari senin mau pesan papan
+MAN-027," LAUNCHING KANTOR BARU, BUTUH BUNGA UCAPAN SELAMAT ",Peresmian,tim_manual_seed,True,launching kantor baru butuh bunga ucapan selamat
+MAN-028,kak mau order standing flower buat grand opening klinik gigi di cinere,Peresmian,tim_manual_seed,True,kak mau order standing flower buat grand opening klinik gigi di cinere
+MAN-029,  pesan papan bunga selamat & sukses pembukaan cabang baru resto  ,Peresmian,tim_manual_seed,True,pesan papan bunga selamat sukses pembukaan cabang baru resto
+MAN-030,butuh rangkaian anggrek buat ucapan pelantikan direktur baru besok,Peresmian,tim_manual_seed,True,butuh rangkaian anggrek buat ucapan pelantikan direktur baru besok
+MAN-031,"ayah teman meninggal pagi ini, mau kirim karangan bunga",Dukacita,tim_manual_seed,True,ayah teman meninggal pagi ini mau kirim karangan bunga
+MAN-032,"turut berduka, bisa antar ke rumah duka di beji?",Dukacita,tim_manual_seed,True,turut berduka bisa antar ke rumah duka di beji
+MAN-033,kak urgent mau pesan papan bunga turut berduka cita kirim hari ini,Dukacita,tim_manual_seed,True,kak urgent mau pesan papan bunga turut berduka cita kirim hari ini
+MAN-034,standing flower warna putih buat melayat ke rumah duka sentra medika ada?,Dukacita,tim_manual_seed,True,standing flower warna putih buat melayat ke rumah duka sentra medika ada
+MAN-035,mau kirim bunga belasungkawa atas wafatnya ibunda rekan kerja kami,Dukacita,tim_manual_seed,True,mau kirim bunga belasungkawa atas wafatnya ibunda rekan kerja kami
+MAN-036,"teman lagi down banget habis dipecat, mau kasih bunga",Penyemangat,tim_manual_seed,True,teman lagi down banget habis dipecat mau kasih bunga
+MAN-037,"sahabatku lagi dirawat di rs, bunga yg bikin semangat apa ya",Penyemangat,tim_manual_seed,True,sahabatku lagi dirawat di rs bunga yang bikin semangat apa ya
+MAN-038,kak ada buket bunga matahari buat jenguk temen yg lagi opname?,Penyemangat,tim_manual_seed,True,kak ada buket bunga matahari buat jenguk teman yang lagi opname
+MAN-039,mau kirim bunga biar cepet sembuh ke rumah sakit mitra keluarga depok,Penyemangat,tim_manual_seed,True,mau kirim bunga biar cepat sembuh ke rumah sakit mitra keluarga depok
+MAN-040,rekomendasi bunga yg cerah dong kak buat nyemangatin adek yg lagi stres,Penyemangat,tim_manual_seed,True,rekomendasi bunga yang cerah dong kak buat nyemangatin adek yang lagi stres
