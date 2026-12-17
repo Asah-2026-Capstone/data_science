@@ -96,6 +96,7 @@ sample_template = pd.DataFrame({
     "total_price": [150000, 250000],
     "payment_method": ["QRIS", "Tunai"],
     "payment_status": ["Lunas", "DP"],
+    "category": ["Buket", "Karangan Papan"],
     "product_group": ["Buket", "Karangan Papan"],
     "event_category": ["Wisuda", "Peresmian"],
     "data_label": ["data asli", "data asli"],
@@ -138,6 +139,11 @@ if uploaded_file is not None:
             for col_name, default_val in defaults.items():
                 if col_name not in df_up.columns:
                     df_up[col_name] = default_val
+
+            if "category" not in df_up.columns:
+                df_up["category"] = df_up["product_group"]
+            else:
+                df_up["category"] = df_up["category"].fillna(df_up["product_group"])
 
             if upload_mode == "Tampilkan Hanya File Unggahan":
                 df_sales_active = df_up
@@ -246,7 +252,7 @@ k1, k2, k3, k4, k5 = st.columns(5)
 k1.metric("Total Pemasukan", format_idr(total_revenue))
 k2.metric("Pesanan Berhasil", f"{total_tx:,} pesanan")
 k3.metric("Rata-rata Belanja Pelanggan", format_idr(avg_order))
-k4.metric("Kategori Paling Laris", str(top_product))
+k4.metric("Kategori Omzet Tertinggi", str(top_product))
 k5.metric("Rating Google Maps", f"{avg_rating} / 5.0 ({len(df_reviews_base)} ulasan)")
 
 st.markdown("---")
@@ -327,11 +333,18 @@ with tab1:
             st.plotly_chart(fig_prod, use_container_width=True)
 
         top_row = prod_df.iloc[-1]
+        top_vol_row = prod_df.sort_values("transaksi", ascending=False).iloc[0]
         share_pct = (top_row["omzet"] / total_revenue * 100) if total_revenue > 0 else 0
+        vol_note = (
+            f", sementara kategori dengan **jumlah pesanan terbanyak** adalah **{top_vol_row[prod_col]}** "
+            f"(**{int(top_vol_row['transaksi'])} pesanan**)"
+            if top_vol_row[prod_col] != top_row[prod_col]
+            else ""
+        )
         st.info(
             f"💡 **Ringkasan & Saran Produk:**\n\n"
-            f"* **Produk Paling Laris:** Pada periode yang dipilih, kategori **{top_row[prod_col]}** menghasilkan pemasukan terbesar yaitu "
-            f"**{format_idr(top_row['omzet'])}** ({share_pct:.1f}% dari total pemasukan, sebanyak **{int(top_row['transaksi'])} pesanan**).\n"
+            f"* **Kategori Penyumbang Terbesar:** Pada periode yang dipilih, kategori **{top_row[prod_col]}** menghasilkan pemasukan terbesar yaitu "
+            f"**{format_idr(top_row['omzet'])}** ({share_pct:.1f}% dari total pemasukan, sebanyak **{int(top_row['transaksi'])} pesanan**){vol_note}.\n"
             f"* **Saran untuk Toko:** Pastikan stok bunga segar dan kertas pembungkus (*wrapping*) untuk kategori **{top_row[prod_col]}** "
             f"selalu dilebihkan agar tidak kehabisan saat pesanan sedang ramai."
         )
@@ -360,16 +373,30 @@ with tab2:
         with t2_left:
             seg_df = (
                 df_valid.groupby("day_segment", as_index=False)
-                .agg(transaksi=("transaction_id", "count"), omzet=("total_price", "sum"))
+                .agg(
+                    transaksi=("transaction_id", "count"),
+                    omzet=("total_price", "sum"),
+                    hari=("date", "nunique"),
+                )
             )
+            seg_df["avg_trx_hari"] = (seg_df["transaksi"] / seg_df["hari"]).round(2)
+            seg_df["avg_omzet_hari"] = (seg_df["omzet"] / seg_df["hari"]).round(0)
             fig_seg = px.bar(
                 seg_df,
                 x="day_segment",
                 y="omzet",
                 color="day_segment",
                 text="transaksi",
+                hover_data=["hari", "avg_trx_hari", "avg_omzet_hari"],
                 title="Perbandingan Penjualan Hari Kerja vs. Akhir Pekan",
-                labels={"day_segment": "Kelompok Hari", "omzet": "Total Pemasukan (Rp)", "transaksi": "Jumlah Pesanan"},
+                labels={
+                    "day_segment": "Kelompok Hari",
+                    "omzet": "Total Pemasukan (Rp)",
+                    "transaksi": "Jumlah Pesanan",
+                    "hari": "Jumlah Hari Aktif",
+                    "avg_trx_hari": "Rata-rata Pesanan/Hari",
+                    "avg_omzet_hari": "Rata-rata Pemasukan/Hari (Rp)",
+                },
                 color_discrete_map={
                     "Akhir Pekan (Jumat–Minggu)": "#00695C",
                     "Hari Kerja (Senin–Kamis)": "#5C6BC0",
@@ -390,18 +417,41 @@ with tab2:
                 x="hour",
                 y="transaksi",
                 markers=True,
+                hover_data=["omzet"],
                 title="Jam Paling Ramai Pembeli (WIB)",
-                labels={"hour": "Jam Pemesanan (00–23 WIB)", "transaksi": "Jumlah Pesanan"},
+                labels={"hour": "Jam Pemesanan (00–23 WIB)", "transaksi": "Jumlah Pesanan", "omzet": "Total Pemasukan (Rp)"},
                 color_discrete_sequence=["#EF6C00"],
             )
             st.plotly_chart(fig_hour, use_container_width=True)
 
-        peak_hour = int(hour_df.loc[hour_df["transaksi"].idxmax(), "hour"]) if len(hour_df) > 0 else 12
+        if len(hour_df) > 0:
+            max_trx = int(hour_df["transaksi"].max())
+            peak_trx_hours = hour_df.loc[hour_df["transaksi"] == max_trx, "hour"].astype(int).tolist()
+            peak_trx_str = ", ".join(f"{h:02d}.00" for h in peak_trx_hours)
+            peak_omz_row = hour_df.loc[hour_df["omzet"].idxmax()]
+            peak_omz_hour = int(peak_omz_row["hour"])
+            peak_omz_val = float(peak_omz_row["omzet"])
+            hr_min, hr_max = int(hour_df["hour"].min()), int(hour_df["hour"].max())
+        else:
+            max_trx, peak_trx_str, peak_omz_hour, peak_omz_val, hr_min, hr_max = 0, "-", 12, 0.0, 9, 19
+
+        seg_summary_line = ""
+        if len(seg_df) == 2:
+            we_row = seg_df[seg_df["day_segment"] == "Akhir Pekan (Jumat–Minggu)"].iloc[0]
+            wd_row = seg_df[seg_df["day_segment"] == "Hari Kerja (Senin–Kamis)"].iloc[0]
+            seg_summary_line = (
+                f"* **Rata-rata Harian (Akhir Pekan vs. Hari Kerja):** Akhir pekan rata-rata **{we_row['avg_trx_hari']:.2f} pesanan/hari** "
+                f"(**{format_idr(we_row['avg_omzet_hari'])}/hari**), sedangkan hari kerja rata-rata **{wd_row['avg_trx_hari']:.2f} pesanan/hari** "
+                f"(**{format_idr(wd_row['avg_omzet_hari'])}/hari**).\n"
+            )
+
         st.info(
             f"💡 **Ringkasan & Saran Jam Operasional:**\n\n"
-            f"* **Waktu Paling Ramai:** Pesanan cenderung meningkat menjelang akhir pekan (**Jumat–Minggu**) dan "
-            f"paling ramai pada siang hingga sore hari (puncak sekitar pukul **{peak_hour:02d}.00 WIB**, dengan jam sibuk utama pukul **10.00–19.00 WIB**).\n"
-            f"* **Saran untuk Toko:** Pada jam sibuk siang–sore saat toko sedang fokus merangkai pesanan, fitur "
+            f"{seg_summary_line}"
+            f"* **Pola Jam Operasional ({hr_min:02d}.00–{hr_max:02d}.00 WIB):** Frekuensi pesanan tertinggi tercatat pada pukul "
+            f"**{peak_trx_str} WIB** ({max_trx} pesanan/jam), sedangkan puncak **pemasukan (omzet)** terjadi pada pukul "
+            f"**{peak_omz_hour:02d}.00 WIB** (**{format_idr(peak_omz_val)}**).\n"
+            f"* **Saran untuk Toko:** Pada periode ramai dan akhir pekan (Jumat–Minggu) saat toko fokus merangkai pesanan, fitur "
             f"**Asisten Rekomendasi Bunga di Website** dapat membantu menjawab pertanyaan harga dan pilihan buket pelanggan secara otomatis."
         )
 
@@ -445,14 +495,25 @@ with tab3:
             )
             st.plotly_chart(fig_pay, use_container_width=True)
 
-        top_event = ev_df.iloc[0]["event_category"]
-        top_pay = pay_df.sort_values("transaksi", ascending=False).iloc[0]["payment_method"]
+        ev_by_trx = ev_df.sort_values("transaksi", ascending=False)
+        ev_by_omz = ev_df.sort_values("omzet", ascending=False)
+        top_ev_trx_name = ev_by_trx.iloc[0]["event_category"]
+        top_ev_trx_cnt = int(ev_by_trx.iloc[0]["transaksi"])
+        top_ev_omz_name = ev_by_omz.iloc[0]["event_category"]
+        top_ev_omz_val = float(ev_by_omz.iloc[0]["omzet"])
+        next_ev_list = ", ".join(ev_by_trx["event_category"].iloc[1:4].tolist())
+
+        pay_sorted = pay_df.sort_values("transaksi", ascending=False)
+        top_pay = pay_sorted.iloc[0]["payment_method"]
+        top_pay_pct = (pay_sorted.iloc[0]["transaksi"] / total_tx * 100) if total_tx > 0 else 0
+
         st.info(
             f"💡 **Ringkasan & Saran Pembayaran:**\n\n"
-            f"* **Acara Terbanyak:** Pesanan paling banyak berasal dari momen **{top_event}**, diikuti oleh momen Wisuda/Sidang, "
-            f"Ulang Tahun, dan Hadiah Romantis.\n"
-            f"* **Cara Bayar Favorit:** Pembayaran paling sering menggunakan **{top_pay}**, sehingga fitur pembayaran digital "
-            f"(*QRIS & Transfer Bank*) di website sudah sangat sesuai dengan kebiasaan pelanggan."
+            f"* **Acara Terbanyak & Omzet Tertinggi:** Dari jumlah pesanan, momen terbanyak adalah **{top_ev_trx_name}** "
+            f"({top_ev_trx_cnt} pesanan), diikuti oleh **{next_ev_list or '-'}**. Dari nilai pemasukan, penyumbang terbesar adalah "
+            f"**{top_ev_omz_name}** (**{format_idr(top_ev_omz_val)}**).\n"
+            f"* **Cara Bayar Favorit:** Pembayaran paling sering menggunakan **{top_pay}** ({top_pay_pct:.1f}% pesanan), "
+            f"sehingga dukungan pembayaran digital (**QRIS**) di website sudah sesuai dengan kebiasaan pelanggan dan kebijakan toko."
         )
 
 # ------------------------------------------------------------------------------
@@ -498,7 +559,8 @@ with tab4:
         f"(karangan papan), sehingga bisa menjangkau pembeli dari berbagai anggaran.\n"
         f"* **Kepuasan Pembeli:** Sebanyak **{pos_pct:.1f}% ({pos_count} dari {len(df_reviews_base)})** ulasan di Google Maps "
         f"memberikan bintang 5 (rata-rata **{avg_rating}/5,0**) karena bunga dinilai segar dan pelayanan cepat. "
-        f"Untuk mempertahankan rating ini, pastikan pengemasan (*packing*) tetap dicek teliti saat pesanan sedang menumpuk."
+        f"Untuk mempertahankan rating ini, pastikan pengemasan (*packing*), kualitas kesegaran bunga (termasuk pendampingan staf baru), "
+        f"serta kecepatan konfirmasi status pengiriman selalu terjaga saat pesanan sedang padat."
     )
 
     with st.expander("Lihat Daftar Lengkap Harga Produk Toko"):
